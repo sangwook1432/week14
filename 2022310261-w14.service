@@ -1,0 +1,11 @@
+[Unit]
+Description=Week 14 Echo Daemon Service
+After=network.target
+
+[Service]
+Type=forking
+ExecStart=/home/spl/week14/2022310261-w14 1398
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
